@@ -4,7 +4,7 @@
 
 [![Which one would you play twice?](preview.jpg)](https://armendq.github.io/after-hours-playtest/?from=github)
 
-Three original browser games. No download, game login or payment required. Try one round of each or go straight to a game.
+The team at After Hours Arcade created all three games. We used AI tools, including Codex to help with development, including code, art and sound. Play free on your phone or computer without a download or account. The games run without live AI services.
 
 | Free demo | First move |
 | --- | --- |
@@ -14,8 +14,12 @@ Three original browser games. No download, game login or payment required. Try o
 
 ## Optional feedback
 
-Choose **Feedback** or **My feedback** to review your results. Play history stays on your device unless you choose to share it. The form collects no email addresses. Opening the form transfers the draft to Google. Press **Submit** to share the report with the developer.
+After your first move, choose **Feedback** to tell us if the goal was clear. To try another game, choose **All games**. If you come back tomorrow, use the same browser and share your updated results so we know you returned.
+
+Play history stays on your device unless you choose to share it. The form collects no email addresses. Opening the form transfers the draft to Google. Press **Submit** to share the report with the developer.
 
 You can also download your own results, or choose **Other options** to prepare a public GitHub issue. Submitting an issue publishes your results under your GitHub username. Leave out personal information.
 
-AI tools helped create the games, code, art and sounds. After Hours Arcade hosts these free prototypes. They run in your browser without live AI services.
+## Sharing the games
+
+Credit **After Hours Arcade** as the creator of Salvage the Sun, Night Dispatch and Ferry Full. Use external links only. Open the games on our site without embedding them.
